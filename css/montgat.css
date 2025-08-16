@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-transform: capitalize;
+    scroll-behavior: smooth;
+}
+/* start header */
+.header {
+    background-color: rgb(174, 174, 185);
+    border-radius: 10px;
+    margin-top: 10px;
+    width: 100%;
+    position: fixed;
+    z-index: 1000;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: space-between;
+}
+/* continer of you pages*/
+ .continer {
+    width: 75%;
+    margin-left: auto;
+    margin-right: auto;
+    overflow: hidden;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.header .continer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+@media (min-width: 768px){
+    .continer {
+        width: 750px;
+    }
+ }
+ @media (min-width: 992px){
+    .continer {
+        width: 950px;
+    }
+ }
+ @media (min-width: 1200px){
+    .continer {
+        width: 1170px;
+    }
+ }
+ img {
+    width: 80px;
+ }
+.header .link .icon {
+    display: flex;
+    width: 30px;
+    flex-wrap: wrap;
+}
+.header .link .icon span {
+    background-color: black;
+    margin-bottom: 5px;
+    height: 2px;
+}
+.header .link .icon span:first-child {
+    width: 100%;
+    
+}
+.header .link .icon span:nth-child(2) {
+    width: 30%;
+}
+.header .link .icon span:last-child {
+    width: 80%;
+}
+.header .continer .link img {
+    width: 50px;
+}
+.header .link ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    position: absolute;
+    background-color: rgb(158, 158, 158);
+    padding: 15px;
+    min-width: 100px;
+    z-index: 1;
+ }
+ .header .link ul li a  {
+    text-decoration: none;
+
+    padding: 15px;
+    display: none;
+ }
+ .header .link ul li a:hover {
+    padding-left: 25px;
+ } 
+ .header .link:hover a {
+    display: block;
+    color: black;
+ }
+/* End header*/
+/* Start Our Products */
+.head-cont {
+    margin-top: 0;
+    font-size: 60px;
+    color: rgb(235, 232, 228);
+    text-align: center;
+}
+h3 {
+    text-align: center;
+    font-size: 40px;
+    background-color: #c0b6b9;
+    color: #272829;
+    line-height: 1.7;
+
+}
+table td {
+    background-color: #607D8B;
+    margin: 0 auto;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    display: grid;
+    justify-content: center;
+
+}
+th {
+    font-size: large;
+}
+table {
+    width: 100%;
+}
+h4 {
+    text-align: center;
+    font-size: larger;
+}
+.our-products .mon table th , td {
+    font-size: 20px;
+}
+.our-products .mon table th ,h4 {
+    color: #272829;
+    font-size: 30px;
+}
+/* End Our Products */
+/* Start Footer */
+.footer {
+    background-color: dimgrey;
+    margin-top: 30px;
+}
+.footer .foot {
+    text-align: center;
+    padding: 30px; 
+}
+.footer .foot .text {
+    font-size: 30px;
+    font-weight: 600;
+    opacity: 0.5;
+}
+.footer .foot .text span {
+    color: aqua;
+}
+/* End Footer*/
